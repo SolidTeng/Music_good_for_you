@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('mountain.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: white;
+    transition: filter 0.2s ease;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 5px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(26, 35, 53, 0.6);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+    color: cyan;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: cyan;
+}
+
+.search-box input {
+    padding: 6px 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+.player {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    width: 350px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 40px rgba(0,255,255,0.4);
+}
+
+h2 {
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px cyan;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 15px;
+    font-weight: bold;
+    background: black;
+    color: cyan;
+}
+
+.controls button {
+    background: black;
+    border: 2px solid cyan;
+    padding: 10px 18px;
+    margin: 10px 5px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    color: cyan;
+    transition: 0.3s;
+}
+
+.controls button:hover {
+    background: cyan;
+    color: black;
+    box-shadow: 0 0 20px cyan;
+    transform: scale(1.1);
+}
+
+input[type="range"] {
+    width: 100%;
+    margin-top: 20px;
+}
+
+#timeDisplay {
+    margin-top: 10px;
+    font-size: 14px;
+    color: cyan;
+}
